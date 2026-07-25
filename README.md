@@ -23,4 +23,4 @@ This project is a responsive landing page developed using HTML, CSS, and JavaScr
 - JavaScript
 
 ### Author
-Your Name
+Dhanya Sri
